@@ -1,0 +1,37 @@
+# 流れイメージ
+        ┌─────────────┐ 
+        │ 　　　Codex CLI          │ 
+        └──────┬──────┘ 
+               　     │ 
+               MCP Context Server 
+                      │              
+     ┌─────┬──── ┬────┐ 
+     ▼          ▼         ▼        ▼ 
+requirements architecture design figma-export
+
+# 実行内容
+- context-builder.shを実行
+	1. docsを収集
+	1. git diffを収集
+	1. 未完了タスクを収集
+	1. token budget計算
+	1. codex起動
+- 目的は「Codexに全部渡す」のではなく、MCP + Context Builder + Budget Manager を挟んで、必要なコンテキストだけを動的注入する構成
+- 定義するコマンド例
+```
+get_requirements()
+get_architecture()
+get_open_tasks()
+```
+```
+server.tool( 
+       "getArchitecture", 
+       async () => { 
+           return fs.readFileSync( 
+               "./docs/architecture/architecture.md", 
+               "utf8" 
+           ); 
+       }
+```
+
+ 
