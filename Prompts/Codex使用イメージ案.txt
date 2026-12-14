@@ -34,4 +34,8 @@ server.tool(
        }
 ```
 
+- 以下資料の内容を反映する
+- [ハーネスエンジニアリング](https://serio-fishing-map.atlassian.net/wiki/spaces/WDOY/pages/60719125)
+- [コンテキストエンジニアリング](https://serio-fishing-map.atlassian.net/wiki/spaces/WDOY/pages/66191363)
+
  
